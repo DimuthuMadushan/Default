@@ -1,0 +1,9 @@
+[package]
+org = "dimuthu"
+name = "notificationservice"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "NotificationService"
+
+[build-options]
+sticky = true

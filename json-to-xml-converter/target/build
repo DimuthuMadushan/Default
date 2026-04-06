@@ -1,0 +1,58 @@
+{
+  "last_build_time": 1775107583072,
+  "last_update_time": 1775107583072,
+  "last_bal_toml_update_time": 1775107546889,
+  "distribution_version": "2201.13.3-20260327-220300-069aa52f",
+  "last_modified_time": {
+    "json_to_xml_converter": 1775107546889
+  },
+  "last_build_options": {
+    "testReport": false,
+    "codeCoverage": false,
+    "skipTests": true,
+    "compilationOptions": {
+      "experimental": false,
+      "cloud": "",
+      "dumpGraph": false,
+      "dumpRawGraphs": false
+    }
+  },
+  "src_meta_info": [
+    {
+      "file": "/Users/dimuthu/Documents/Integrator/Default/json-to-xml-converter/main.bal",
+      "hash": "dc7bfd00dd685b9e8849a93e6f69f2c54ce52505214ce712cffee0709644fbc8",
+      "size": 842,
+      "lastModifiedTime": 1775107546887
+    },
+    {
+      "file": "/Users/dimuthu/Documents/Integrator/Default/json-to-xml-converter/Ballerina.toml",
+      "hash": "b5e72e9aefb2ac00af97037e681b9dceec685b02e5ec7bf18e3ea622f7b85aba",
+      "size": 99,
+      "lastModifiedTime": 1775107546889
+    }
+  ],
+  "target_exec_meta_info": {
+    "file": "/Users/dimuthu/Documents/Integrator/Default/json-to-xml-converter/target/backup/bin/json_to_xml_converter.jar",
+    "hash": "84d38f09b7791937a8ef3dec3b6a34f36f634203ee491912bf0ed958a840b283",
+    "size": 52247241,
+    "lastModifiedTime": 1775107583565
+  },
+  "settings_meta_info": {
+    "file": "/Users/dimuthu/.ballerina/Settings.toml",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "lastModifiedTime": 1740113214482
+  },
+  "ballerina_toml_meta_info": {
+    "file": "/Users/dimuthu/Documents/Integrator/Default/json-to-xml-converter/Ballerina.toml",
+    "hash": "b5e72e9aefb2ac00af97037e681b9dceec685b02e5ec7bf18e3ea622f7b85aba",
+    "size": 99,
+    "lastModifiedTime": 1775107546889
+  },
+  "imports": [
+    "ballerina/data.xmldata",
+    "ballerina/http",
+    "ballerina/io",
+    "ballerina/log"
+  ]
+}

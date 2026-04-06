@@ -1,0 +1,57 @@
+{
+  "last_build_time": 1775448042907,
+  "last_update_time": 1775448042907,
+  "last_bal_toml_update_time": 1775447737200,
+  "distribution_version": "2201.13.3-20260327-220300-069aa52f",
+  "last_modified_time": {
+    "automated_file_processor": 1775447737201
+  },
+  "last_build_options": {
+    "testReport": false,
+    "codeCoverage": false,
+    "skipTests": true,
+    "compilationOptions": {
+      "experimental": false,
+      "cloud": "",
+      "dumpGraph": false,
+      "dumpRawGraphs": false
+    }
+  },
+  "src_meta_info": [
+    {
+      "file": "/Users/dimuthu/Documents/Integrator/Default/automated-file-processor/Ballerina.toml",
+      "hash": "68ba8d4671ed27c6c9cf1e684616e2db13520b9180d3ee3cab69fb877d223034",
+      "size": 102,
+      "lastModifiedTime": 1775447737200
+    },
+    {
+      "file": "/Users/dimuthu/Documents/Integrator/Default/automated-file-processor/automation.bal",
+      "hash": "8a73083b2f29b74237031583424fa8efaa3cda3fcac4a6c9ae3bac788f3788f8",
+      "size": 574,
+      "lastModifiedTime": 1775447737201
+    }
+  ],
+  "target_exec_meta_info": {
+    "file": "/Users/dimuthu/Documents/Integrator/Default/automated-file-processor/target/backup/bin/automated_file_processor.jar",
+    "hash": "c8c2236c50b3340ad40b5a7bc589a860059d36d8de297a8be791ec8db9947089",
+    "size": 11435286,
+    "lastModifiedTime": 1775448043097
+  },
+  "settings_meta_info": {
+    "file": "/Users/dimuthu/.ballerina/Settings.toml",
+    "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0,
+    "lastModifiedTime": 1740113214482
+  },
+  "ballerina_toml_meta_info": {
+    "file": "/Users/dimuthu/Documents/Integrator/Default/automated-file-processor/Ballerina.toml",
+    "hash": "68ba8d4671ed27c6c9cf1e684616e2db13520b9180d3ee3cab69fb877d223034",
+    "size": 102,
+    "lastModifiedTime": 1775447737200
+  },
+  "imports": [
+    "ballerina/io",
+    "ballerina/lang.regexp",
+    "ballerina/log"
+  ]
+}

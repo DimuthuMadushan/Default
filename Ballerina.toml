@@ -1,0 +1,2 @@
+[workspace]
+packages = ["persist", "rest_api_aggregation", "automation", "notificationservice", "graphql"]

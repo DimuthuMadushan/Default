@@ -1,0 +1,9 @@
+[package]
+org = "dimuthu"
+name = "graphql"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "GraphQL"
+
+[build-options]
+sticky = true
